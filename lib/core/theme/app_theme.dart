@@ -14,8 +14,8 @@ class AppTheme {
       brightness: b,
     ).copyWith(primary: AppColors.red, surface: bg, onSurface: fg);
 
-    // Prompt: ฟอนต์ไทยเหลี่ยมมน อ่านง่าย ดูเป็นสายเด็กแนว Gen Z
-    final textTheme = GoogleFonts.promptTextTheme(
+    // Anuphan: ฟอนต์ไทยทรงทันสมัย เป็นมิตร อ่านง่ายทั้งไทยและอังกฤษ
+    final textTheme = GoogleFonts.anuphanTextTheme(
       ThemeData(brightness: b).textTheme,
     ).apply(bodyColor: fg, displayColor: fg);
 

@@ -1,19 +1,7 @@
-# Fast Heal 
-
+# Fast Heal
 1. flutter create fast_heal --org com.example
-2. (ไฟล์ android/app/src/main/AndroidManifest.xml: เปลี่ยน android:label เป็น "Fast Heal")
-2. คัดลอกโฟลเดอร์ lib, assets และไฟล์ pubspec.yaml ทับของเดิม
-3. เพิ่มใน android/app/src/main/AndroidManifest.xml ก่อนปิด </manifest>:
-
-   <queries>
-     <intent>
-       <action android:name="android.intent.action.DIAL"/>
-       <data android:scheme="tel"/>
-     </intent>
-   </queries>
-
-   และเพิ่มบรรทัดนี้เหนือ <application ...>:
-   <uses-permission android:name="android.permission.INTERNET"/>
-
-4. flutter pub get
-5. flutter run
+2. คัดลอก lib, assets, supabase, pubspec.yaml ทับของเดิม
+3. AndroidManifest.xml: INTERNET, queries DIAL, android:label="Fast Heal"
+4. Supabase: รัน supabase/schema.sql แล้วใส่ URL กับ anon key ใน lib/core/config/supabase_config.dart
+5. ใส่รูปใน assets/images ชื่อ unconscious.png burn.png snakebite.png fracture.png
+6. flutter pub get && flutter run -d edge
