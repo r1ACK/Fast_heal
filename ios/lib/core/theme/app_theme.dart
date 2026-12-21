@@ -1,0 +1,36 @@
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+
+import 'app_colors.dart';
+
+class AppTheme {
+  static ThemeData build(Brightness b) {
+    final dark = b == Brightness.dark;
+    final bg = dark ? AppColors.darkBg : AppColors.lightBg;
+    final fg = dark ? Colors.white : const Color(0xFF111114);
+
+    final scheme = ColorScheme.fromSeed(
+      seedColor: AppColors.red,
+      brightness: b,
+    ).copyWith(primary: AppColors.red, surface: bg, onSurface: fg);
+
+    // Prompt: ฟอนต์ไทยเหลี่ยมมน อ่านง่าย ดูเป็นสายเด็กแนว Gen Z
+    final textTheme = GoogleFonts.promptTextTheme(
+      ThemeData(brightness: b).textTheme,
+    ).apply(bodyColor: fg, displayColor: fg);
+
+    return ThemeData(
+      useMaterial3: true,
+      brightness: b,
+      colorScheme: scheme,
+      scaffoldBackgroundColor: bg,
+      textTheme: textTheme,
+      appBarTheme: AppBarTheme(
+        backgroundColor: bg,
+        foregroundColor: fg,
+        elevation: 0,
+        scrolledUnderElevation: 0,
+      ),
+    );
+  }
+}
