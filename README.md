@@ -1,4 +1,4 @@
-# Fast Heal (โครงโปรเจกต์ 20%)
+# Fast Heal 
 
 1. flutter create fast_heal --org com.example
 2. (ไฟล์ android/app/src/main/AndroidManifest.xml: เปลี่ยน android:label เป็น "Fast Heal")
